@@ -1,0 +1,35 @@
+.smuta-modes { display:inline-flex; align-items:center; gap:.25rem; }
+.smuta-modes[hidden], .smuta-panel[hidden] { display:none; }
+.smuta-modes button {
+  border:1px solid #b5c9df; border-radius:.55rem; background:#f5f9fe; color:#203d5f;
+  min-width:2.25rem; min-height:2.25rem; font:inherit; font-weight:700; cursor:pointer;
+}
+.smuta-modes button[aria-pressed="true"] { background:#244d78; border-color:#244d78; color:#fff; }
+.smuta-panel { margin:1rem 0; padding:clamp(.8rem,2.5vw,1.5rem); background:#f4f8fd;
+  border:1px solid #d5e2f1; border-radius:1rem; }
+.smuta-panel h2 { margin:0 0 .7rem; font-size:1.3rem; color:#192e47; }
+.smuta-panel h3 { margin:1.05rem 0 .6rem; font-size:1.05rem; }
+.smuta-dates { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(8.5rem,100%),1fr)); gap:.45rem; }
+.smuta-dates a { display:flex; flex-direction:column; gap:.13rem; padding:.55rem .65rem;
+  border:1px solid #c5d8ec; border-radius:.55rem; background:linear-gradient(150deg,#e1eefb,#fff);
+  color:#243b53; text-decoration:none; font-size:.87rem; min-height:3.65rem; }
+.smuta-dates a:nth-child(n+5) { background:linear-gradient(150deg,#eee7f4,#fff); }
+.smuta-dates a:nth-child(n+8) { background:linear-gradient(150deg,#e0f0e9,#fff); }
+.smuta-dates a:nth-child(n+10) { background:linear-gradient(150deg,#f7edd9,#fff); }
+.smuta-dates a:hover,.smuta-dates a:focus-visible { border-color:#244d78; }
+.smuta-dates b { color:#12395d; }
+.smuta-links { display:flex; flex-wrap:wrap; gap:.45rem; }
+.smuta-links a { border:1px solid #bcd1e9; border-radius:.55rem; padding:.4rem .62rem;
+  color:#214c77; text-decoration:none; font-weight:650; background:#fff; }
+.smuta-links a:hover,.smuta-links a:focus-visible { background:#e8f1fc; }
+.smuta-panel li { margin:.35rem 0; }
+.smuta-panel p { margin:.45rem 0 .7rem; }
+.smuta-source-aside a { display:inline-block; margin:.35rem 0; overflow-wrap:anywhere; }
+.smuta-original { margin:.75rem 0; }
+.smuta-original img { display:block; width:100%; height:auto; margin:.25rem auto; max-height:34rem; object-fit:contain; background:white; }
+.smuta-original button { display:block; color:#214c77; border:1px solid #c6d8eb; border-radius:.6rem; background:#f4f8fd; padding:.4rem .65rem; cursor:pointer; font:inherit; max-width:100%; }
+.smuta-original button + a { display:inline-block; margin-top:.4rem; }
+@media(max-width:530px) {
+  .smuta-modes button { min-width:2.5rem; min-height:2.5rem; }
+  .smuta-panel { padding:.85rem; }
+}
