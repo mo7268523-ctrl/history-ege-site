@@ -19,3 +19,14 @@
   margin: 10px 0 0;
   font-size: 14px;
 }
+
+.smuta-study .top-actions,
+.smuta-study #steps,
+.smuta-study .site-footer {
+  display: none;
+}
+
+.smuta-study .source-grid.smuta-practice-grid {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 920px;
+}
