@@ -2,3 +2,20 @@
 .smuta-original img { display:block; width:100%; height:auto; margin:.25rem auto; max-height:34rem; object-fit:contain; background:white; }
 .smuta-original button { display:block; color:#214c77; border:1px solid #c6d8eb; border-radius:.6rem; background:#f4f8fd; padding:.4rem .65rem; cursor:pointer; font:inherit; max-width:100%; }
 .smuta-original button + a { display:inline-block; margin-top:.4rem; }
+
+.variant-retelling > .category-application {
+  margin: 0;
+  padding: 22px 24px 18px;
+  border: 0;
+  border-bottom: 1px solid #cad7e8;
+  border-radius: 0;
+  background: transparent;
+}
+.variant-retelling > .category-application h2 {
+  margin-top: 0;
+  line-height: 1.28;
+}
+.variant-retelling > .category-application .reviewed-source-pages {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
